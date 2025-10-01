@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islamic Culture – Course Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Patrick Hand', cursive;
+      background: repeating-linear-gradient(
+        to bottom,
+        #fff 0px,
+        #fff 39px,
+        #d0d0d0 40px
+      );
+      background-size: 100% 40px;
+      color: #2c2c2c;
+      font-size: 1.6rem;
+      line-height: 2.4rem;
+    }
+
+    header {
+      background-color: #ffffffbb;
+      border-bottom: 2px dashed #aaa;
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      text-transform: uppercase;
+      color: #2c2c2c;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.6rem;
+      margin-top: 10px;
+      color: #555;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 30px 60px;
+      background-color: #ffffffcc;
+    }
+
+    .intro {
+      margin-bottom: 40px;
+      font-size: 1.7rem;
+      color: #333;
+    }
+
+    .intro p {
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      border-bottom: 2px dashed #f4d03f;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      color: #1a1a1a;
+    }
+
+    .weeks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+    }
+
+    .week-link {
+      display: block;
+      padding: 16px 10px;
+      background-color: #fff8b3;
+      color: #2c2c2c;
+      text-decoration: none;
+      font-size: 1.6rem;
+      border: 2px dashed #f4d03f;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .week-link:hover {
+      background-color: #fff58a;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #fff;
+      border-top: 2px dashed #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.5rem;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #d4a900;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+.week-link.locked {
+  background-color: #f0f0f0;
+  border: 2px dashed #bbb;
+  color: #aaa;
+  cursor: not-allowed;
+  pointer-events: none;
+  position: relative;
+}
+
+.week-link.locked::after {
+  content: '🔒';
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.4rem;
+}
+
+.week-link.completed {
+  background-color: #e0ffd4;
+  color: #4b6b3d;
+  border: 2px dashed #9acd32;
+  cursor: not-allowed;
+  pointer-events: none;
+  position: relative;
+}
+
+.week-link.completed::after {
+  content: '✅';
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.4rem;
+}
+
+    @media screen and (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .week-link {
+        font-size: 1.4rem;
+        padding: 12px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Islamic Culture</h1>
+    <p>Khalifa University – Lecture Notes</p>
+  </header>
+
+  <div class="container">
+    <div class="intro">
+
+      <p><strong>Note:</strong> Only Lectures that are completed and yet to be tested are available</p>
+    </div>
+
+    <h2>Course Weeks</h2>
+    <div class="weeks-grid">
+      <a class="week-link completed" href="week1.html" class="week-link">Week 1</a>
+      <a class="week-link completed" href="week2.html" class="week-link">Week 2</a>
+      <a class="week-link completed" href="week3.html" class="week-link">Week 3</a>
+      <a href="week4.html" class="week-link">Week 4</a>
+      <a href="week56.html" class="week-link">Weeks 5 & 6</a>
+      <a class="week-link locked" href="week7.html" class="week-link">Week 7</a>
+      <a class="week-link locked" href="week8.html" class="week-link">Week 8</a>
+      <a class="week-link locked"href="week9.html" class="week-link">Week 9</a>
+      <a class="week-link locked" href="week10.html" class="week-link">Week 10</a>
+      <a class="week-link locked" href="week11.html" class="week-link">Week 11</a>
+      <a class="week-link locked" href="week12.html" class="week-link">Week 12</a>
+      <a class="week-link locked" href="week13.html" class="week-link">Week 13</a>
+      <a class="week-link locked" href="week14.html" class="week-link">Week 14</a>
+      <a class="week-link locked" href="week15.html" class="week-link">Week 15</a>
+      <a class="week-link locked" href="week16.html" class="week-link">Week 16</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Islamic Culture | <a href="privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+
+</body>
+
+</html>
